@@ -80,7 +80,7 @@ jupyter notebook main.ipynb
 
 ## 🎓 Context
 
-This project was developed as a **research internship project** at Thirvu Soft Pvt Ltd (Dec 2025 – Apr 2026) and as an academic research project at PSGR Krishnammal College for Women, Bharathiar University.
+This project was developed as a **research internship project** at Thirvu Soft Pvt Ltd (Dec 2025 – Mar 2026) and as an academic research project at PSGR Krishnammal College for Women, Bharathiar University.
 
 ---
 
