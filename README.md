@@ -45,7 +45,6 @@ Real-time Anomaly Detection
 - ✅ Continuous identity verification without additional hardware
 - ✅ Real-time anomaly flagging with low false positive rate
 - ✅ Reduced reliance on single-point authentication
-- ✅ Significantly lowered identity fraud and impersonation risk on exam platforms
 
 ---
 
